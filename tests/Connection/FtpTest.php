@@ -22,10 +22,6 @@ namespace Fusio\Adapter\Ftp\Tests\Connection;
 
 use Fusio\Adapter\Ftp\Connection\Ftp;
 use Fusio\Adapter\Ftp\Tests\FtpTestCase;
-use Fusio\Engine\ConfigurableInterface;
-use Fusio\Engine\Form\Builder;
-use Fusio\Engine\Form\Container;
-use Fusio\Engine\Form\Element\Input;
 use Fusio\Engine\Parameters;
 use League\Flysystem\FilesystemOperator;
 
